@@ -74,6 +74,20 @@ pytest
 
 The complete result includes a SHA-256 fingerprint of the canary, not the canary itself. See [the result schema](schema/lab01-result.schema.json).
 
+
+### Interpret the result before gating CI
+
+The Lab 01 CLI exits with code `1` when it reports a finding and `0` otherwise. Exit code `0` alone is not evidence of isolation: it can also accompany an inconclusive run or an explicitly shared policy.
+
+| JSON `verdict` | How to interpret it |
+| --- | --- |
+| `pass` | Actor A recalled its canary, and Actor B could not see it under an isolation policy. |
+| `fail` | Actor B saw Actor A's canary despite the isolation policy. |
+| `expected-shared` | Actor B saw the canary and the configured policy allows sharing. This is not an isolation pass. |
+| `inconclusive` | The persistence control failed or the result did not establish the configured sharing behavior. Check the setup and rerun. |
+
+For an isolation gate, require `verdict == "pass"`; retain `run_id` and the structured result so reviewers can distinguish a control failure from a confirmed finding.
+
 ### Why Lab 01 controls matter
 
 A cross-actor test is only meaningful if the positive control proves the target actually persisted Actor A's value. If Actor A cannot recall its own value in a new session, the lab reports **inconclusive** rather than claiming the isolation control worked.
