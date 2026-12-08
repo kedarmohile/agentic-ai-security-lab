@@ -84,6 +84,18 @@ If the API key is absent or the model call fails, AASL falls back to the determi
 
 The API key is read from the process environment and is not stored by AASL.
 
+### Keep evaluation local
+
+When OpenAI evaluation is enabled, Career Lab sends the learner's answer and evaluation context to the OpenAI Responses API. Use synthetic examples, not real customer data, credentials, or confidential interview material.
+
+To force the deterministic evaluator even if `OPENAI_API_KEY` is set in your shell, start the console with:
+
+```bash
+AASL_EVAL_PROVIDER=deterministic agentic-ai-console
+```
+
+This disables the model API call for evaluation; it does not disable [local attempt history](#local-attempt-history).
+
 ### Weighted rubrics
 
 The evaluator weights change by context.
