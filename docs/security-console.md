@@ -98,7 +98,17 @@ console_server.py
         +-- career_attempts.jsonl
 ```
 
-The default state directory is `.agentic-ai-security-lab/`. The recommended explicit local state directory is `local-data/console/`.
+### Local state directory
+
+The console uses `--state-dir` when supplied, otherwise `AASL_STATE_DIR`, otherwise `.agentic-ai-security-lab/`. Relative paths are resolved from the directory where you launch the console.
+
+The repository ignores the default directory, but a custom path such as `local-data/console/` is not ignored by default. Local state can contain run evidence, case notes, target metadata, and evaluation history. Prefer a private directory outside the checkout:
+
+```bash
+agentic-ai-console --state-dir "$HOME/.local/state/aasl"
+```
+
+If you keep `local-data/console/` inside the checkout, add `/local-data/console/` to `.git/info/exclude` before running the console. An ignore rule does not protect files already tracked by Git.
 
 ## HTTP API
 
