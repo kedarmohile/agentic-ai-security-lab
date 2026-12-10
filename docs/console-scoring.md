@@ -16,7 +16,11 @@ Completed deterministic runs normally score 96-98. A failed positive control cap
 
 ## Posture Score
 
-The Command Center posture is the mean Control Score of the latest run for each assessed lab. Unassessed labs are not silently treated as passing or failing. Assessment coverage is always shown beside posture.
+The Command Center posture is the rounded mean Control Score of the latest stored run for each assessed lab. The dashboard averages Evidence Confidence over those same runs. A lab counts toward coverage once it has a stored run, even if the latest verdict is inconclusive. A rerun can change the scores without increasing coverage.
+
+For example, a single controlled run can show posture 96 with coverage of 1 out of 5 labs. That score says nothing about the other four labs. Read posture alongside coverage and inspect inconclusive results before drawing a conclusion.
+
+The findings counters are historical: they count findings across all stored runs. A later controlled run can improve posture without clearing findings from earlier runs. Use each finding's run evidence to tell earlier observations from the latest result.
 
 ## Hunt Points
 
