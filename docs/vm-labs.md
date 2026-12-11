@@ -90,6 +90,10 @@ Portable correctness does not depend on snapshots. The portable reset model is *
 
 This produces the same clean lab state across supported host families.
 
+Use **Stop VM** and then **Start VM** if you want to pause and resume the same guest without discarding its files. **Reset VM** discards work stored only inside the guest. Before resetting, save any reviewed notes you need to keep in a private location on the host, outside the repository.
+
+Career Lab evaluations already saved by the console are separate from guest files. They live in `career_attempts.jsonl` in the console's [local state directory](security-console.md#local-state-directory), which a VM reset does not clear.
+
 ## Why not store prebuilt VM disks
 
 Large disk images in Git would be:
