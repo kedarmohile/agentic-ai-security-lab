@@ -55,6 +55,10 @@ A mission linked to a lab is complete when the run history contains:
 
 This ensures learners see both the intended control and the failure condition.
 
+Academy completion and XP come from the run history in the console's [local state directory](security-console.md#local-state-directory). Switching directories changes which history the Academy reads. An empty directory starts at Recruit with 0 XP.
+
+Completion records that the required run types are present, not that a control passed. Repeating a run type already in the history does not increase XP for that mission. For a security conclusion, open the individual run in **Runs** and inspect its verdict and evidence.
+
 ## XP and ranks
 
 | Rank | XP |
