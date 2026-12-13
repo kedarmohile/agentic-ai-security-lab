@@ -2,6 +2,10 @@
 
 AASL uses a local-first commercial model so unlimited learning does not imply unlimited cloud-compute liability.
 
+## What the local console does today
+
+The Pricing page previews the launch plans in USD. The local build has no checkout or subscription enforcement. Switching between Monthly and Annual only changes the prices shown. **Explore Core** and **Preview Pro** open the local Simulation Range; the Pro button does not provision a hosted VM or start a subscription.
+
 ## Recommended launch plans
 
 | Plan | Monthly | Annual | Positioning |
