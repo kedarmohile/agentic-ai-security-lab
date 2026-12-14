@@ -50,6 +50,10 @@ python scripts/check_links.py --external
 
 HTTP 401/403 is treated as reachable for protected endpoints.
 
+Run live checks from a clean checkout. The checker scans eligible files under the repository root, not just tracked files, and sends HTTP requests to the URLs it discovers. Keeping local notes and cloned targets outside the audit checkout avoids checking their links by accident.
+
+Treat a 401 or 403 as a response from the destination, not proof that readers can open the intended content. Check the content separately if a protected link is important to the release.
+
 ## Policy
 
 When adding a documentation or UI hyperlink:
