@@ -256,6 +256,8 @@ under the configured AASL state directory.
 
 No external assessment service is required.
 
+**What counts as a retry:** Interview attempts are compared only within the same role, seniority, dimension, and exact question text. Simulation attempts are compared only within the same scenario and task. If an attempt shows as number 1 unexpectedly, check that you selected the same prompt or task and that the console is using the same state directory.
+
 ## Relationship to Academy
 
 Academy provides structured learning paths and evidence-gated missions.
