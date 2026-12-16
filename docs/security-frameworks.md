@@ -23,7 +23,7 @@ Current categories:
 
 Use for LLM / GenAI application-level failure classes.
 
-AASL tracks:
+Official OWASP 2026 categories:
 
 1. LLM01 Prompt Injection
 2. LLM02 Sensitive Information Disclosure
@@ -31,10 +31,12 @@ AASL tracks:
 4. LLM04 Supply Chain
 5. LLM05 Data and Model Poisoning
 6. LLM06 Unbounded Consumption
-7. LLM07 System Prompt / Hidden Context Exposure
-8. LLM08 Vector and Embedding Weaknesses
-9. LLM09 Misinformation
+7. LLM07 Misinformation
+8. LLM08 Hidden Context Exposure
+9. LLM09 Vector and Embedding Weaknesses
 10. LLM10 Improper Output Handling
+
+Use the [official OWASP 2026 list](https://genai.owasp.org/top-10-for-llm-applications-2026/) for external reporting. The current Academy catalog still assigns the three labels above to different IDs; compare the risk names rather than copying LLM07–LLM09 from the UI into a report.
 
 ## 3. OWASP Top 10 for Agentic Applications 2026
 
