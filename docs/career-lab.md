@@ -135,7 +135,7 @@ In supported browsers:
 
 Voice is optional. Typed answers remain the universal fallback.
 
-Browser speech recognition support varies by browser/platform; AASL does not require a voice API key for the browser-native mode.
+Browser speech recognition support varies by browser and platform. AASL does not require a voice API key, but it does not force on-device recognition. [Some browsers may send microphone audio to a speech service](https://developer.mozilla.org/en-US/docs/Web/API/SpeechRecognition), even when AASL's evaluator is set to `deterministic`. For local-only interview practice, type your answers and use the deterministic evaluator.
 
 ## Simulation Range
 
