@@ -110,6 +110,8 @@ agentic-ai-console --state-dir "$HOME/.local/state/aasl"
 
 If you keep `local-data/console/` inside the checkout, add `/local-data/console/` to `.git/info/exclude` before running the console. An ignore rule does not protect files already tracked by Git.
 
+If history looks empty after starting the console from another directory, check the state path before rerunning anything. Restart with `--state-dir` pointing to the original directory to see its saved runs, cases and Career Lab attempts. For a backup, stop the console before copying the directory and keep the copy private. Target registrations can refer to paths on the original machine, so copying state alone is not a portable transfer of those targets.
+
 ## HTTP API
 
 ### Core lab / operations APIs
