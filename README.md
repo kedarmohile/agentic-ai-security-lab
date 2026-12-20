@@ -12,6 +12,15 @@ Underneath those experiences, the repository keeps the original principle: turn 
 
 AASL deliberately keeps general cybersecurity and AppSec coverage, while specializing deeply in **GenAI and Agentic AI security** through OWASP LLM/Agentic risk models and MITRE ATLAS adversary techniques.
 
+## Community challenges
+
+Try a short, no-setup exercise on synthetic evidence. Post your reasoning in the linked GitHub issue:
+
+- [Evidence Challenge #1: Was access actually denied?](https://github.com/kedarmohile/agentic-ai-security-lab/issues/16) — give your verdict and name the evidence you would ask for next.
+- [Code Action #1: Fix the audit log that records too much](https://github.com/kedarmohile/agentic-ai-security-lab/issues/17) — propose one fix and one regression test using invented data.
+
+Keep real credentials, logs, and vulnerability details out of public replies.
+
 ## Labs
 
 | Lab | Security question | Status |
