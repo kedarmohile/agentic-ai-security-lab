@@ -18,6 +18,7 @@ Try a short, no-setup exercise on synthetic evidence. Post your reasoning in the
 
 - [Evidence Challenge #1: Was access actually denied?](https://github.com/kedarmohile/agentic-ai-security-lab/issues/16) — give your verdict and name the evidence you would ask for next.
 - [Code Action #1: Fix the audit log that records too much](https://github.com/kedarmohile/agentic-ai-security-lab/issues/17) — propose one fix and one regression test using invented data.
+- [Code Action #2: Count completed jobs, not duplicate events](https://github.com/kedarmohile/agentic-ai-security-lab/issues/18) — propose a deduplication key and a regression test.
 
 Keep real credentials, logs, and vulnerability details out of public replies.
 
