@@ -47,7 +47,13 @@ def markdown_anchors(path: Path) -> set[str]:
     for line in path.read_text(encoding="utf-8").splitlines():
         match = re.match(r"^#{1,6}\s+(.+?)\s*#*\s*$", line)
         if match:
-            anchors.add(markdown_slug(match.group(1)))
+            base = markdown_slug(match.group(1))
+            anchor = base
+            suffix = 1
+            while anchor in anchors:
+                anchor = f"{base}-{suffix}"
+                suffix += 1
+            anchors.add(anchor)
     return anchors
 
 
