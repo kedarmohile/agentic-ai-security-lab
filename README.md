@@ -354,6 +354,16 @@ pytest -q
 
 CI runs the test suite on Python 3.11, 3.12, and 3.13.
 
+For UI changes, run the separate Chromium acceptance suite (Python 3.12 in CI):
+
+```bash
+python -m pip install -e ".[dev,ui]"
+python -m playwright install chromium
+python -m pytest -q tests_e2e
+```
+
+On Linux, if browser system dependencies are missing, use `python -m playwright install --with-deps chromium` instead of the browser-only install command.
+
 ## License
 
 Apache-2.0.
