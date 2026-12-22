@@ -13,15 +13,15 @@ The audit covers:
 
 ## Internal links
 
-All real internal repository links resolve.
-
-The automated regression test is:
+Run the internal check from the repository root after changing a link or moving a heading:
 
 ~~~bash
 python scripts/check_links.py
 ~~~
 
-It runs in CI through `pytest` and fails when a Markdown/HTML target or anchor no longer exists.
+The internal check also runs through `pytest` in CI. If it fails, the local command prints the source file, target, and reason. A `missing anchor` points to a heading in the source document; a `missing target anchor` points to a heading in the linked Markdown file.
+
+Repeated Markdown headings get numbered anchors in document order. For example, three `Setup` headings get `#setup`, `#setup-1`, and `#setup-2` when those anchors aren't already taken. After moving or renaming a repeated heading, check which section the link now opens, not just whether the anchor still resolves.
 
 ## External destinations verified
 
